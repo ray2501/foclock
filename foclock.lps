@@ -18,11 +18,11 @@
         <LoadedDesigner Value="True"/>
         <UsageCount Value="23"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="52"/>
-        <CursorPos X="23" Y="52"/>
+        <TopLine Value="34"/>
+        <CursorPos X="9" Y="47"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="14">
+    <JumpHistory HistoryIndex="18">
       <Position>
         <Filename Value="main.pas"/>
         <Caret Line="35" Column="3" TopLine="17"/>
@@ -82,6 +82,22 @@
       <Position>
         <Filename Value="main.pas"/>
         <Caret Line="92" Column="55" TopLine="92"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="29" Column="5" TopLine="13"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="63" Column="3" TopLine="60"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="59" Column="3" TopLine="56"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="80" Column="24" TopLine="62"/>
       </Position>
     </JumpHistory>
     <RunParams>

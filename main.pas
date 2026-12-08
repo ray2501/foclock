@@ -19,10 +19,18 @@ type
     Timer1: TTimer;
     procedure FormCloseQuery(Sender: TObject; var CanClose: boolean);
     procedure FormCreate(Sender: TObject);
+    procedure FormMouseDown(Sender: TObject; Button: TMouseButton;
+      Shift: TShiftState; X, Y: integer);
+    procedure FormMouseMove(Sender: TObject; Shift: TShiftState; X, Y: integer);
+    procedure FormMouseUp(Sender: TObject; Button: TMouseButton;
+      Shift: TShiftState; X, Y: integer);
     procedure FormPaint(Sender: TObject);
     procedure Timer1Timer(Sender: TObject);
     procedure MenuItem1Click(Sender: TObject);
   private
+    FDragging: boolean;
+    FDragOffset: TPoint;
+
     procedure DrawHand(MyCanvas: TCanvas; cx, cy, lengthPx: integer;
       angleRad: double; widthPx: integer; mycolor: TColor);
   public
@@ -43,6 +51,32 @@ begin
   DoubleBuffered := True;
   Width := 350;
   Height := 450;
+end;
+
+procedure TForm1.FormMouseDown(Sender: TObject; Button: TMouseButton;
+  Shift: TShiftState; X, Y: integer);
+begin
+  if Button = mbLeft then
+  begin
+    FDragging := True;
+    FDragOffset := Point(X, Y);
+  end;
+end;
+
+procedure TForm1.FormMouseMove(Sender: TObject; Shift: TShiftState; X, Y: integer);
+begin
+  if FDragging then
+  begin
+    Left := Left + (X - FDragOffset.X);
+    Top := Top + (Y - FDragOffset.Y);
+  end;
+end;
+
+procedure TForm1.FormMouseUp(Sender: TObject; Button: TMouseButton;
+  Shift: TShiftState; X, Y: integer);
+begin
+  if Button = mbLeft then
+    FDragging := False;
 end;
 
 procedure TForm1.FormCloseQuery(Sender: TObject; var CanClose: boolean);

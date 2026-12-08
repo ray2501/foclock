@@ -15,6 +15,9 @@ object Form1: TForm1
   LCLVersion = '5.0.1.0'
   OnCloseQuery = FormCloseQuery
   OnCreate = FormCreate
+  OnMouseDown = FormMouseDown
+  OnMouseMove = FormMouseMove
+  OnMouseUp = FormMouseUp
   OnPaint = FormPaint
   object Label1: TLabel
     Left = 48
@@ -26,6 +29,9 @@ object Form1: TForm1
     Font.Height = -64
     ParentColor = False
     ParentFont = False
+    OnMouseDown = FormMouseDown
+    OnMouseMove = FormMouseMove
+    OnMouseUp = FormMouseUp
   end
   object PopupMenu1: TPopupMenu
     Left = 16
